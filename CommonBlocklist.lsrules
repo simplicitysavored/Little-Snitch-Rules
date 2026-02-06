@@ -1,0 +1,66 @@
+{
+  "description": "这是一个自用的通用拦截配置",
+  "name": "通用拦截",
+  "rules": [
+    {
+      "action": "deny",
+      "remote-domains": "appstorrent.ru"
+    },
+    {
+      "action": "deny",
+      "remote-domains": "google-analytics.com"
+    },
+    {
+      "action": "deny",
+      "remote-domains": "doubleclick.net"
+    },
+    {
+      "action": "deny",
+      "remote-domains": "segment.io"
+    },
+    {
+      "action": "deny",
+      "remote-domains": "sentry.io"
+    },
+    {
+      "action": "deny",
+      "remote-domains": "mixpanel.com"
+    },
+    {
+      "action": "deny",
+      "remote-domains": "amplitude.com"
+    },
+    {
+      "action": "deny",
+      "remote-domains": "loggly.com"
+    },
+    {
+      "action": "deny",
+      "remote-domains": "datadoghq.com"
+    },
+    {
+      "action": "deny",
+      "remote-domains": "adjust.com"
+    },
+    {
+      "action": "deny",
+      "remote-domains": "branch.io"
+    },
+    {
+      "action": "deny",
+      "remote-domains": "kochava.com"
+    },
+    {
+      "action": "deny",
+      "remote-domains": "appsflyer.com"
+    },
+    {
+      "action": "deny",
+      "remote-domains": "crashlytics.com"
+    },
+    {
+      "action": "deny",
+      "remote-domains": "app-measurement.com"
+    }
+  ]
+}
