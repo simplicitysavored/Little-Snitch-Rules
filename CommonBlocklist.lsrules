@@ -4,62 +4,77 @@
   "rules": [
     {
       "action": "deny",
+      "notes": "一个俄罗斯知名的盗版/破解软件分享网站",
       "remote-domains": "appstorrent.ru"
     },
     {
       "action": "deny",
+      "notes": "Google 提供的用户访问统计与行为分析服务",
       "remote-domains": "google-analytics.com"
     },
     {
       "action": "deny",
+      "notes": "Google 广告投放与用户追踪网络",
       "remote-domains": "doubleclick.net"
     },
     {
       "action": "deny",
+      "notes": "常见第三方用户行为采集与事件上报平台",
       "remote-domains": "segment.io"
     },
     {
       "action": "deny",
+      "notes": "应用崩溃日志与错误上报服务",
       "remote-domains": "sentry.io"
     },
     {
       "action": "deny",
+      "notes": "用户行为与产品使用情况分析平台",
       "remote-domains": "mixpanel.com"
     },
     {
       "action": "deny",
+      "notes": "产品使用数据与事件分析服务",
       "remote-domains": "amplitude.com"
     },
     {
       "action": "deny",
+      "notes": "集中式日志收集与分析平台",
       "remote-domains": "loggly.com"
     },
     {
       "action": "deny",
+      "notes": "应用性能监控与日志上报服务",
       "remote-domains": "datadoghq.com"
     },
     {
       "action": "deny",
+      "notes": "广告归因与用户转化追踪平台，常见于移动应用",
       "remote-domains": "adjust.com"
     },
     {
       "action": "deny",
+      "notes": "深度链接与用户归因分析服务",
       "remote-domains": "branch.io"
     },
     {
       "action": "deny",
+      "notes": "广告效果统计与用户画像分析平台",
       "remote-domains": "kochava.com"
     },
     {
       "action": "deny",
+      "notes": "应用安装来源与转化数据分析服务",
       "remote-domains": "appsflyer.com"
     },
     {
       "action": "deny",
+      "notes": "Firebase 旗下的崩溃与稳定性数据上报服务",
       "remote-domains": "crashlytics.com"
     },
     {
       "action": "deny",
+      "notes": "Google Firebase 的应用事件与行为统计服务",
       "remote-domains": "app-measurement.com"
     }
   ]
